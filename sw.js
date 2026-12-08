@@ -1,5 +1,5 @@
-const CACHE='luna-growth-world-v4';
-const FILES=['./','./index.html','./app.js','./parent-gate.js','./style.css','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./badge-kitty-paw.png','./assets/little-cutie-badge-v4.svg','./assets/little-snow-badge-v2.svg','./assets/rainbow-gem-badge-v2.svg'];
+const CACHE='luna-growth-world-v5';
+const FILES=['./','./index.html','./app.js','./parent-gate.js','./style.css','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./badge-kitty-paw.png','./assets/little-cutie-badge-v4.svg','./assets/little-snow-badge-v2.svg','./assets/rainbow-gem-badge-v2.svg','./assets/青牙咪.png','./assets/心彩团子.png','./assets/斑奇.png'];
 // Download a complete fresh version, then wait for old app windows to close.
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(path=>new Request(path,{cache:'reload'}))))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('luna-growth-world-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));

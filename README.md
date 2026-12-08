@@ -46,7 +46,9 @@
 
 ## 发布
 
-GitHub Pages 选择 main 分支根目录。发布 index.html、style.css、app.js、parent-gate.js、sw.js、manifest.webmanifest、icon.svg、icon-192.png、icon-512.png、badge-kitty-paw.png 和 .nojekyll。程序支持项目子目录，无需构建。更新时递增 sw.js 中缓存名，并同步 app.js 的离线状态检查。
+GitHub Pages 选择 main 分支根目录。发布 index.html、style.css、app.js、parent-gate.js、sw.js、manifest.webmanifest、icon.svg、icon-192.png、icon-512.png、badge-kitty-paw.png、assets/little-cutie-badge-v4.svg、assets/little-snow-badge-v2.svg、assets/rainbow-gem-badge-v2.svg 和 .nojekyll。程序支持项目子目录，无需构建。更新时递增 sw.js 中缓存名，并同步 app.js 的离线状态检查。
+
+离线缓存版本为 luna-growth-world-v4。新版本下载时刷新 HTTP 缓存，避免复用旧 JS；等待旧页面关闭后启用完整新版本。联网打开并等待下载，关闭所有童话花园入口，再重新打开。三个 SVG 徽章也可离线显示。应用兼容没有 structuredClone 的旧版 Android 浏览器。
 
 不要上传孩子的备份、验证脚本和预览截图。
 
@@ -56,7 +58,9 @@ GitHub Pages 选择 main 分支根目录。发布 index.html、style.css、app.j
 
 ## 玩偶徽章收藏
 
-商店新增永久玩偶徽章册，第一款为 Luna 设计的“小猫爪”。每次独立阅读获得一枚徽章，显示日期、绘本名称（选填）与该枚徽章的抽奖机会。每天最多获得一枚；过去日期不可补领。每枚附带一次纯玩抽奖，只含电视半小时、电视一小时、游乐场、爬山四种卡，各 1/4 机会。抽奖结果与机会使用状态在一个事务中保存，徽章永久保留；每枚机会仅用一次，多窗口旧状态会被拒绝。魔法棒仍抽七种普通卡，独立记账。
+商店的永久玩偶徽章册包含“小猫爪”“小可爱”“小雪”“彩虹宝石”四款 Luna 设计的形象。“小可爱”使用 v4 SVG，“小雪”和“彩虹宝石”使用 v2 SVG；“小猫爪”原有图片和稳定 id 保留。家长确认独立阅读时可以选择收集哪款。
+
+每次独立阅读获得一枚徽章，显示日期、绘本名称（选填）与该枚徽章的抽奖机会。四款合计每天最多获得一枚；过去日期不可补领。每枚附带一次纯玩抽奖，只含电视半小时、电视一小时、游乐场、爬山四种卡，各 1/4 机会。抽奖结果与机会使用状态在一个事务中保存，徽章永久保留；每枚机会仅用一次，多窗口旧状态会被拒绝。魔法棒仍抽七种普通卡，独立记账。
 
 后续新增玩偶时，把图片放入项目并在 app.js 的 dollTypes 数组增加稳定 id、名称、图片路径和描述，同时加入 sw.js 缓存清单。家长确认表单自动显示可选形象，徽章册自动扩充；保留已有形象的 id 以兼容历史记录。
 

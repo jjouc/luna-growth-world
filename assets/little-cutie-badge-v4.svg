@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+ <title id="title">小可爱 · 无外轮廓猫脸徽章</title>
+ <desc id="desc">按 Luna 原画和家长说明重绘：白底无外轮廓猫脸，两只眼睛、鼻子、胡须，右上粉色蝴蝶结，左耳橘色花纹，下方两个粉色爪垫的小猫爪。</desc>
+ <defs><clipPath id="crop"><rect width="512" height="512" rx="112"/></clipPath></defs>
+ <g clip-path="url(#crop)">
+  <rect width="512" height="512" fill="#fffdfb"/>
+  <!-- The blank paper suggests the face; only separate features are drawn. -->
+  <!-- Small orange markings remain confined to the left ear. -->
+  <g fill="none" stroke="#eab17a" stroke-width="6" stroke-linecap="round">
+   <path d="M186 163 L200 174"/>
+   <path d="M185 177 L197 186"/>
+   <path d="M185 190 L193 196"/>
+  </g>
+  <ellipse cx="220" cy="253" rx="12" ry="15" fill="#68536f"/>
+  <ellipse cx="296" cy="253" rx="12" ry="15" fill="#68536f"/>
+  <path d="M248 273 Q257 269 266 273 L257 283 Z" fill="#68536f"/>
+  <path d="M257 282 V289 M257 289 Q247 297 239 289 M257 289 Q267 297 275 289" fill="none" stroke="#68536f" stroke-width="4" stroke-linecap="round"/>
+  <g fill="none" stroke="#68536f" stroke-width="5" stroke-linecap="round">
+   <path d="M192 274 L137 264 M189 283 L131 283 M193 293 L141 304"/>
+   <path d="M323 274 L377 264 M326 283 L383 283 M322 293 L376 304"/>
+  </g>
+  <!-- The pink bow sits on the viewer's right, over the ear. -->
+  <g fill="#e9acca" stroke="#c884ad" stroke-width="4" stroke-linejoin="round">
+   <path d="M326 180 C313 162 291 159 291 177 C292 195 310 195 329 185 Z"/>
+   <path d="M337 180 C351 162 370 161 371 179 C370 197 351 195 335 186 Z"/>
+   <ellipse cx="332" cy="183" rx="9" ry="10" fill="#df98be"/>
+  </g>
+  <!-- Two paw prints below the face, as in the original drawing. -->
+  <g transform="translate(211 382)">
+   <path d="M-31-3 C-39-17-32-34-18-31 C-12-45 8-44 14-31 C29-34 39-20 33-5 C43 21 22 40 0 37 C-24 41-44 21-31-3 Z" fill="#fffdfb" stroke="#68536f" stroke-width="5"/>
+   <ellipse cx="-18" cy="-17" rx="7" ry="9" fill="#eaa8c7"/><ellipse cx="0" cy="-25" rx="7" ry="9" fill="#eaa8c7"/><ellipse cx="20" cy="-15" rx="7" ry="8" fill="#eaa8c7"/>
+   <ellipse cx="1" cy="10" rx="18" ry="17" fill="#eaa8c7"/><ellipse cx="1" cy="10" rx="9" ry="9" fill="#eddaa8"/>
+  </g>
+  <g transform="translate(304 382)">
+   <path d="M-31-3 C-39-17-32-34-18-31 C-12-45 8-44 14-31 C29-34 39-20 33-5 C43 21 22 40 0 37 C-24 41-44 21-31-3 Z" fill="#fffdfb" stroke="#68536f" stroke-width="5"/>
+   <ellipse cx="-18" cy="-17" rx="7" ry="9" fill="#eaa8c7"/><ellipse cx="0" cy="-25" rx="7" ry="9" fill="#eaa8c7"/><ellipse cx="20" cy="-15" rx="7" ry="8" fill="#eaa8c7"/>
+   <ellipse cx="1" cy="10" rx="18" ry="17" fill="#eaa8c7"/><ellipse cx="1" cy="10" rx="9" ry="9" fill="#eddaa8"/>
+  </g>
+  <path d="M0 0 H512 V106 C462 115 427 108 391 111 C352 115 320 106 284 111 C245 117 215 109 181 115 C143 123 115 112 80 114 C48 117 24 109 0 112 Z" fill="#efbe98"/>
+  <text x="256" y="80" text-anchor="middle" fill="#4e4254" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-weight="600" font-size="44" letter-spacing="7">小可爱</text>
+ </g>
+</svg>
